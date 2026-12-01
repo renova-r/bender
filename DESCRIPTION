@@ -1,11 +1,13 @@
 Package: bender
 Type: Package
-Title: Bender Client
-Version: 0.1.1
-Author: Dylan Heirstraeten
+Title: Client for the Bender Hyperparameter Optimizer
+Version: 0.1.1.9001
+Authors@R: c(person("Dylan", "Heirstraeten", role = "aut"),
+    person("Valentin", "Thorey", role = "cre", email = "valentin@dreem.com"))
 Maintainer: Valentin Thorey <valentin@dreem.com>
 Description: R client for Bender Hyperparameters optimizer : <https://bender.dreem.com>
     The R client allows you to communicate with the Bender API and therefore submit some new trials within your R script itself.
+    Compatibility updates by Renova.
 License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
